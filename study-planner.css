@@ -1,5 +1,8 @@
-style{
-
-
-    
-}
+.done { text-decoration: line-through; opacity: 0.6;     }
+body { font-family : system-ui, sans-serif; max-width: 600px; margin: auto; padding:16px; background-color: #054c46; } 
+form { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+input, button {font: inherit; padding:8px 12px; border-radius: 8px; border: 1px solid #aab; }
+button{ cursor: pointer; background-color: #0a7c74; color: white; }
+li {margin: 10px 0; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+section { text-align:center; margin-top: 32px; }
+#time { font-size: 4rem; margin: 8px; }
