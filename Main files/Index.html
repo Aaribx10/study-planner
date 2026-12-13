@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top-bar">
+    <h1>Study Planner</h1>
+    <button type="button" id="theme-toggle">Dark Mode</button>
+  </header>
+
+  <section class="progress-section">
+    <div class="progress-header">
+      <span>Progress</span>
+      <span id="progress-text">0 / 0 tasks done (0%)</span>
+    </div>
+    <div class="progress-track">
+      <div id="progress-bar" class="progress-fill"></div>
+    </div>
+  </section>
+
+  <form id="task-form">
+    <input id="task-name" type="text" placeholder="Task" required>
+    <input id="task-subject" type="text" placeholder="Subject (e.g. Math)" required>
+    <input id="task-date" type="date" required>
+    <button type="submit">Add</button>
+  </form>
+
+  <div class="filter-row">
+    <label for="subject-filter">Filter by subject:</label>
+    <select id="subject-filter">
+      <option value="All">All</option>
+    </select>
+  </div>
+
+  <ul id="task-list"></ul>
+
+  <section class="timer-section">
+    <h2>Focus timer</h2>
+    <div class="mode-buttons">
+      <button type="button" id="focus-mode" class="active-mode">Focus (25:00)</button>
+      <button type="button" id="break-mode">5-Min Break (05:00)</button>
+    </div>
+    <p id="time">25:00</p>
+    <div class="timer-controls">
+      <button type="button" id="start">Start</button>
+      <button type="button" id="pause">Pause</button>
+      <button type="button" id="reset">Reset</button>
+    </div>
+  </section>
+
+  <script src="Script.js"></script>
+</body>
+</html>
