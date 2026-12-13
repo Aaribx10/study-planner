@@ -1,8 +1,163 @@
-.done { text-decoration: line-through; opacity: 0.6;     }
-body { font-family : system-ui, sans-serif; max-width: 600px; margin: auto; padding:16px; background-color: #054c46; } 
-form { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
-input, button {font: inherit; padding:8px 12px; border-radius: 8px; border: 1px solid #aab; }
-button{ cursor: pointer; background-color: #0a7c74; color: white; }
-li {margin: 10px 0; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-section { text-align:center; margin-top: 32px; }
-#time { font-size: 4rem; margin: 8px; }
+:root {
+    --bg-page: #f0f4f8;
+    --bg-page: #ffffff;
+    --bg-input: #f8fafc;
+    --text-main: #1e293b
+    --text-muted: #64748b;
+  --border-color: #cbd5e1;
+  
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --break-accent: #0d9488;
+  --break-hover: #0f766e;
+  
+  --danger: #ef4444;
+  --danger-bg: #fee2e2;
+  --success: #10b981;
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+}
+
+
+[data-theme="dark"] {
+  --bg-page: #0f172a;
+  --bg-card: #1e293b;
+  --bg-input: #0f172a;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --border-color: #334155;
+  
+  --primary: #6366f1;
+  --primary-hover: #818cf8;
+  --break-accent: #14b8a6;
+  --break-hover: #2dd4bf;
+  
+  --danger: #f87171;
+  --danger-bg: rgba(239, 68, 68, 0.15);
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+}
+
+ *{
+    box-sizing: border-box;
+    margin: 0;
+    padding:0;
+ }
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height:1.5;
+    padding:24px 16px;
+    transition: background-color 0.25s ease, color 0.25 ease;
+}
+.app-container{
+    max-width: 680px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.app-header h1{
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+.subtitle{
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+.icon-btn {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    font-size: 1.25rem;
+    cursor:  pointer;
+    display: grid;
+    place-items: center;
+    box-shadow: var(--shadow);
+    transition: transform 0.15s ease;
+}
+.icon-btn:hover {
+  transform: scale(1.05);
+}
+.card{
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding:24px;
+    box-shadow: var(--shadow);
+    transition: background-color 0.25s ease, border-color 0.25 ease;
+}
+.btn{
+    font: inherit;
+    font-weight: 600;
+    font-size: 0.9 rem;
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+.primary-btn {
+  background-color: var(--primary);
+  color: #ffffff;
+}
+
+
+.primary-btn:hover {
+  background-color: var(--primary-hover);
+}
+
+.secondary-btn {
+  background-color: var(--bg-input);
+  color: var(--text-main);
+  border-color: var(--border-color);
+}
+
+
+.secondary-btn:hover {
+  border-color: var(--text-muted);
+}
+
+
+.text-btn {
+  background: transparent;
+  color: var(--text-muted);
+  padding: 6px 10px;
+  font-size: 0.85rem;
+}
+
+
+.text-btn:hover {
+  color: var(--danger);
+  background: var(--danger-bg);
+}
+.timer-card{
+    text-align:center;
+}
+.mode-switch{
+    display:inline-flex;
+    background-color: var(--bg-input);
+    padding:4px;
+    border-radius: 12 px;
+    border: 1 px solid var(--border-color);
+    margin-bottom: 12 px;
+}
+.mode-btn{
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: all 0.2s  ease;
+}
